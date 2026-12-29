@@ -1,4 +1,4 @@
-#Hi, I'm Karen Morán 👋 
+# Hi, I'm Karen Morán 👋 
 
 Environmental Engineer & Geospatial Data Analyst based in the **Hannover region, Germany**. I build reproducible Python workflows combining satellite remote sensing, terrain modeling, and multimodal routing to support **climate adaptation, disaster risk management, and sustainable urban planning**.
 
